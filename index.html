@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shaun Sebi Kollannur — Senior AI Engineer</title>
+<meta name="description" content="Senior AI Engineer specialising in Agentic AI, LLM systems and RAG pipelines. 7+ years across US and Indian enterprises.">
+<meta property="og:title" content="Shaun Sebi Kollannur — Senior AI Engineer">
+<meta property="og:description" content="Agentic AI · LLM · RAG · LLMOps. 7+ years building production AI systems.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#05070f; --bg2:#080c18;
+  --panel:rgba(255,255,255,.035); --panel-br:rgba(255,255,255,.09);
+  --txt:#e6ecf7; --muted:#8496b4; --dim:#5b6b87;
+  --cy:#22d3ee; --pu:#a855f7; --gr:#34d399; --am:#fbbf24;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+  --sans:'Space Grotesk',system-ui,-apple-system,sans-serif;
+  --max:1080px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--txt); font-family:var(--sans);
+  line-height:1.65; overflow-x:hidden; -webkit-font-smoothing:antialiased;
+}
+/* ---------- ambient glow + grid ---------- */
+.bgfx{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+.blob{position:absolute;border-radius:50%;filter:blur(110px);opacity:.5}
+.b1{width:620px;height:620px;background:#0e7490;top:-240px;left:-180px}
+.b2{width:560px;height:560px;background:#6d28d9;top:38%;right:-220px;opacity:.42}
+.b3{width:520px;height:520px;background:#065f46;bottom:-220px;left:22%;opacity:.34}
+.grid{
+  position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);
+  background-size:64px 64px;
+  mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 40%,transparent 100%);
+  -webkit-mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 40%,transparent 100%);
+}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+/* ---------- nav ---------- */
+nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);
+  background:rgba(5,7,15,.72);border-bottom:1px solid rgba(255,255,255,.06)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.brand{font-family:var(--mono);font-size:13px;color:var(--gr);white-space:nowrap}
+.brand b{color:var(--txt);font-weight:500}
+.navlinks{display:flex;gap:22px;font-size:13.5px}
+.navlinks a{color:var(--muted);text-decoration:none;transition:color .2s}
+.navlinks a:hover{color:var(--cy)}
+@media(max-width:720px){.navlinks{display:none}}
+
+/* ---------- hero ---------- */
+header{padding:70px 0 40px;position:relative}
+.term{
+  background:linear-gradient(180deg,rgba(10,16,30,.92),rgba(8,12,24,.86));
+  border:1px solid var(--panel-br);border-radius:13px;overflow:hidden;
+  box-shadow:0 24px 70px rgba(0,0,0,.6),0 0 0 1px rgba(34,211,238,.07),0 0 44px rgba(34,211,238,.09);
+  max-width:660px;
+}
+.tbar{display:flex;align-items:center;gap:7px;padding:11px 14px;
+  background:rgba(255,255,255,.04);border-bottom:1px solid var(--panel-br)}
+.dot{width:11px;height:11px;border-radius:50%}
+.d1{background:#ff5f57}.d2{background:#febc2e}.d3{background:#28c840}
+.tbar span{margin-left:8px;font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+.tbody{padding:18px 18px 20px;font-family:var(--mono);font-size:13.5px;min-height:168px}
+.tline{margin-bottom:4px;opacity:0}
+.tline.on{opacity:1}
+.ps1{color:var(--gr)}
+.out{color:var(--cy)}
+.out.p{color:var(--pu)}
+.cur{display:inline-block;width:8px;height:15px;background:var(--gr);
+  vertical-align:-2px;animation:blink 1.05s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+.name{
+  font-size:clamp(38px,8.2vw,76px);font-weight:700;line-height:1.04;
+  margin:40px 0 12px;letter-spacing:-.026em;
+  background:linear-gradient(103deg,#fff 12%,var(--cy) 48%,var(--pu) 88%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 28px rgba(34,211,238,.22));
+}
+.role{font-size:clamp(16px,2.5vw,21px);color:var(--muted);margin-bottom:8px}
+.role b{color:var(--txt);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
+.chip{font-family:var(--mono);font-size:11.5px;padding:5px 11px;border-radius:20px;
+  border:1px solid rgba(34,211,238,.28);color:var(--cy);background:rgba(34,211,238,.07)}
+.chip.pu{border-color:rgba(168,85,247,.3);color:#c4a2f9;background:rgba(168,85,247,.08)}
+.chip.gr{border-color:rgba(52,211,153,.3);color:var(--gr);background:rgba(52,211,153,.07)}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:4px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 19px;border-radius:9px;
+  font-size:14px;font-weight:500;text-decoration:none;transition:.22s;border:1px solid transparent}
+.btn.pri{background:linear-gradient(100deg,var(--cy),#3b82f6);color:#04121a;font-weight:700;
+  box-shadow:0 7px 26px rgba(34,211,238,.3)}
+.btn.pri:hover{transform:translateY(-2px);box-shadow:0 11px 34px rgba(34,211,238,.45)}
+.btn.sec{background:var(--panel);border-color:var(--panel-br);color:var(--txt)}
+.btn.sec:hover{border-color:var(--cy);color:var(--cy);transform:translateY(-2px)}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(152px,1fr));gap:14px;margin:56px 0 10px}
+.stat{background:var(--panel);border:1px solid var(--panel-br);border-radius:12px;
+  padding:20px 16px;text-align:center;position:relative;overflow:hidden;transition:.25s}
+.stat:hover{transform:translateY(-3px);border-color:rgba(34,211,238,.32)}
+.stat::after{content:'';position:absolute;top:0;left:18%;right:18%;height:1px;
+  background:linear-gradient(90deg,transparent,var(--cy),transparent);opacity:.65}
+.snum{font-family:var(--mono);font-size:34px;font-weight:700;color:var(--cy);
+  text-shadow:0 0 24px rgba(34,211,238,.42);line-height:1.1}
+.slab{font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.4}
+
+/* ---------- sections ---------- */
+section{padding:76px 0 8px}
+.shead{display:flex;align-items:baseline;gap:13px;margin-bottom:8px}
+.shead h2{font-size:clamp(23px,3.6vw,31px);font-weight:700;letter-spacing:-.02em}
+.shead .idx{font-family:var(--mono);font-size:13px;color:var(--pu)}
+.sub{color:var(--muted);font-size:14.5px;margin-bottom:30px;max-width:640px}
+
+/* ---------- skills / filter ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:14px}
+.f{font-family:var(--mono);font-size:12.5px;padding:7px 14px;border-radius:8px;cursor:pointer;
+  background:var(--panel);border:1px solid var(--panel-br);color:var(--muted);transition:.2s;user-select:none}
+.f:hover{color:var(--txt);border-color:rgba(255,255,255,.2)}
+.f.act{background:rgba(34,211,238,.13);border-color:var(--cy);color:var(--cy);
+  box-shadow:0 0 18px rgba(34,211,238,.24)}
+.fnote{font-family:var(--mono);font-size:12px;color:var(--dim);margin-bottom:28px;min-height:18px}
+.skgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:14px}
+.skcard{background:var(--panel);border:1px solid var(--panel-br);border-radius:12px;padding:18px;transition:.25s}
+.skcard:hover{border-color:rgba(168,85,247,.36);transform:translateY(-2px)}
+.skcard h3{font-size:13px;font-family:var(--mono);color:var(--pu);margin-bottom:10px;font-weight:500}
+.skcard p{font-size:13.5px;color:var(--muted);line-height:1.72}
+
+/* ---------- timeline ---------- */
+.tl{position:relative;padding-left:34px;margin-top:8px}
+.spine{position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:rgba(255,255,255,.09);border-radius:2px}
+.spinefill{position:absolute;left:0;top:0;width:100%;height:0;border-radius:2px;
+  background:linear-gradient(180deg,var(--cy),var(--pu),var(--gr));box-shadow:0 0 14px rgba(34,211,238,.55)}
+.node{position:relative;margin-bottom:26px;opacity:0;transform:translateY(22px);
+  transition:opacity .6s ease,transform .6s ease}
+.node.vis{opacity:1;transform:none}
+.node.dim{opacity:.2}
+.node::before{content:'';position:absolute;left:-30px;top:19px;width:11px;height:11px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--cy);box-shadow:0 0 13px rgba(34,211,238,.75);z-index:2}
+.node.now::before{background:var(--gr);border-color:var(--gr);box-shadow:0 0 18px rgba(52,211,153,.9);
+  animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{box-shadow:0 0 28px rgba(52,211,153,1)}}
+.card{background:var(--panel);border:1px solid var(--panel-br);border-radius:12px;padding:20px;transition:.25s}
+.card:hover{border-color:rgba(34,211,238,.3);transform:translateX(3px)}
+.crow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;align-items:baseline}
+.co{font-size:17.5px;font-weight:700}
+.dt{font-family:var(--mono);font-size:12px;color:var(--am)}
+.rl{color:var(--cy);font-size:14.5px;margin:1px 0 3px}
+.loc{font-family:var(--mono);font-size:11.5px;color:var(--dim);margin-bottom:12px}
+.card ul{list-style:none;display:flex;flex-direction:column;gap:7px}
+.card li{font-size:13.8px;color:#c3cee0;padding-left:17px;position:relative;line-height:1.62}
+.card li::before{content:'▹';position:absolute;left:0;color:var(--cy)}
+.card li b{color:#fff;font-weight:600}
+.card li em{color:var(--gr);font-style:normal;font-weight:700;font-family:var(--mono)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:13px}
+.tag{font-family:var(--mono);font-size:10.5px;padding:3px 9px;border-radius:5px;
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);color:var(--dim)}
+.mile{font-family:var(--mono);font-size:12px;color:var(--pu);margin:-10px 0 22px;padding-left:2px}
+
+/* ---------- interactive terminal ---------- */
+.live{max-width:760px}
+.livebody{padding:16px;font-family:var(--mono);font-size:13px;height:310px;overflow-y:auto;
+  scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.2) transparent}
+.livebody::-webkit-scrollbar{width:7px}
+.livebody::-webkit-scrollbar-thumb{background:rgba(255,255,255,.16);border-radius:4px}
+.lrow{margin-bottom:3px;white-space:pre-wrap;word-break:break-word}
+.lin{display:flex;align-items:center;gap:8px;padding:0 16px 15px}
+.lin span{font-family:var(--mono);color:var(--gr);font-size:13px}
+.lin input{flex:1;background:transparent;border:0;outline:0;color:var(--txt);
+  font-family:var(--mono);font-size:13px;caret-color:var(--gr)}
+.hint{font-family:var(--mono);font-size:11.5px;color:var(--dim);margin-top:11px}
+.hint code{color:var(--cy);background:rgba(34,211,238,.09);padding:1px 6px;border-radius:4px}
+
+/* ---------- education / footer ---------- */
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.educard{background:var(--panel);border:1px solid var(--panel-br);border-radius:12px;padding:20px;transition:.25s}
+.educard:hover{border-color:rgba(52,211,153,.34);transform:translateY(-2px)}
+.educard .dg{font-size:16px;font-weight:700}
+.educard .sc{color:var(--cy);font-size:13.5px;margin:3px 0}
+.educard .yr{font-family:var(--mono);font-size:11.5px;color:var(--am)}
+footer{margin-top:80px;padding:34px 0 44px;border-top:1px solid rgba(255,255,255,.07);
+  text-align:center;color:var(--dim);font-size:13px}
+footer a{color:var(--cy);text-decoration:none}
+footer a:hover{text-decoration:underline}
+.flinks{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:13px;font-family:var(--mono);font-size:13px}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .node{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="bgfx"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<div class="grid"></div>
+
+<nav><div class="wrap">
+  <div class="brand">shaun@mumbai:~$ <b>resume</b></div>
+  <div class="navlinks">
+    <a href="#skills">skills</a><a href="#journey">journey</a>
+    <a href="#console">console</a><a href="#education">education</a>
+    <a href="Shaun_Kollannur_Resume.pdf" download>resume.pdf</a>
+  </div>
+</div></nav>
+
+<header><div class="wrap">
+  <div class="term">
+    <div class="tbar"><i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i><span>bash — shaun@mumbai — 80×24</span></div>
+    <div class="tbody" id="boot"></div>
+  </div>
+
+  <h1 class="name">Shaun Sebi Kollannur</h1>
+  <p class="role"><b>Senior AI Engineer</b> — Generative AI, LLM &amp; Agentic Systems</p>
+  <div class="chips">
+    <span class="chip">Agentic AI</span><span class="chip pu">LLM / RAG</span>
+    <span class="chip gr">LLMOps</span><span class="chip">Python</span>
+    <span class="chip pu">LangGraph</span><span class="chip gr">Mumbai, India</span>
+  </div>
+  <div class="cta">
+    <a class="btn pri" href="Shaun_Kollannur_Resume.pdf" download>↓ Download Résumé</a>
+    <a class="btn sec" href="https://linkedin.com/in/shaunkollannur" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn sec" href="https://github.com/shauniop" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn sec" href="mailto:shaunkollannur@gmail.com">Email</a>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="snum" data-to="7" data-suf="+">0</div><div class="slab">Years building<br>AI &amp; backend</div></div>
+    <div class="stat"><div class="snum" data-to="80" data-suf="%">0</div><div class="slab">Manual effort cut<br>via agentic AI</div></div>
+    <div class="stat"><div class="snum" data-to="82" data-suf="%">0</div><div class="slab">Accuracy lift<br>from RAG</div></div>
+    <div class="stat"><div class="snum" data-to="90" data-suf="%">0</div><div class="slab">Pipeline<br>automation</div></div>
+    <div class="stat"><div class="snum" data-to="40" data-suf="%">0</div><div class="slab">CDN cost<br>reduction</div></div>
+  </div>
+</div></header>
+
+<section id="skills"><div class="wrap">
+  <div class="shead"><span class="idx">01</span><h2>Skills</h2></div>
+  <p class="sub">Click any tag to spotlight the roles where I actually shipped it — the timeline below filters live.</p>
+  <div class="filters" id="filters"></div>
+  <div class="fnote" id="fnote"></div>
+  <div class="skgrid">
+    <div class="skcard"><h3>// generative ai &amp; agentic</h3><p>Large Language Models, Agentic AI, Multi-Agent Orchestration (LangChain, LangGraph, CrewAI, AutoGen), RAG Pipelines, Prompt Engineering, Fine-Tuning (LoRA/PEFT), Evaluation &amp; Guardrails, MCP, Semantic Search</p></div>
+    <div class="skcard"><h3>// llmops &amp; mlops</h3><p>MLflow, Model Deployment &amp; Monitoring, CI/CD (Jenkins, GitHub Actions), Docker, Kubernetes, Vector Databases (FAISS, Pinecone, Chroma)</p></div>
+    <div class="skcard"><h3>// machine learning &amp; nlp</h3><p>TensorFlow, PyTorch, Scikit-learn, NumPy, Pandas, CRNN, Named Entity Recognition, Intent Classification, OCR, Time-Series, Predictive Analytics</p></div>
+    <div class="skcard"><h3>// backend &amp; cloud</h3><p>Python, Node.js, NestJS, Flask, FastAPI, REST APIs, Microservices, Multi-tenant SSO (OAuth 2.0, SAML 2.0), AWS (S3, CloudFront, SageMaker), Azure, Apache Spark</p></div>
+    <div class="skcard"><h3>// data engineering</h3><p>PostgreSQL (query tuning, indexing, materialized views), SQL, Data Pipelines, FHIR Interoperability, Datadog, JIRA, Git</p></div>
+  </div>
+</div></section>
+
+<section id="journey"><div class="wrap">
+  <div class="shead"><span class="idx">02</span><h2>The Journey</h2></div>
+  <p class="sub">Mumbai → Chicago → Mumbai. Seven years, from CRNN research to production agentic systems.</p>
+  <div class="tl">
+    <div class="spine"><div class="spinefill" id="spinefill"></div></div>
+
+    <div class="node now" data-tags="agentic rag llmops lead">
+      <div class="card">
+        <div class="crow"><span class="co">Unico Connect</span><span class="dt">Jul 2026 — Present</span></div>
+        <div class="rl">Senior AI Engineer</div><div class="loc">⌖ Mumbai, India</div>
+        <ul>
+          <li><b>Architected production multi-agent AI systems</b> using LangGraph and LangChain — autonomous tool-calling and multi-step reasoning that cut manual handling effort by <em>80%</em>.</li>
+          <li><b>Designed enterprise RAG &amp; semantic search</b> over large unstructured client corpora with hybrid retrieval and re-ranking, lifting factual accuracy <em>82%</em>.</li>
+          <li><b>Delivered end-to-end LLM integrations</b> into client-facing products — solution design, prompt life-cycle, evaluation and guardrails through production rollout.</li>
+          <li><b>Lead the AI engineering practice</b> — mentoring engineers, setting LLMOps standards, driving pre-sales solutioning.</li>
+        </ul>
+        <div class="tags"><span class="tag">LangGraph</span><span class="tag">LangChain</span><span class="tag">RAG</span><span class="tag">LLMOps</span><span class="tag">Leadership</span></div>
+      </div>
+    </div>
+
+    <div class="node" data-tags="agentic rag llmops nlp data">
+      <div class="card">
+        <div class="crow"><span class="co">SmartDW Inc.</span><span class="dt">Aug 2025 — Apr 2026</span></div>
+        <div class="rl">AI/ML Engineer</div><div class="loc">⌖ Chicago, US</div>
+        <ul>
+          <li><b>Architected production-grade Agentic RAG</b> with LangChain Agents and custom tools for multi-step reasoning and autonomous validation over enterprise financial data.</li>
+          <li><b>Established the Generative AI roadmap</b> for client reporting — automated narrative generation, cutting manual drafting cycles <em>20%</em>.</li>
+          <li><b>Scaled enterprise LLMOps and ML pipelines</b> with TensorFlow and Scikit-learn across structured and unstructured streams.</li>
+          <li><b>Engineered scalable NLP</b> — OCR extraction, NER and intent classification automating over <em>90%</em> of unstructured pipelines.</li>
+          <li><b>Tuned PostgreSQL</b> structures, indexes and materialized views, boosting downstream model processing <em>25%</em>.</li>
+        </ul>
+        <div class="tags"><span class="tag">Agentic RAG</span><span class="tag">TensorFlow</span><span class="tag">NER / OCR</span><span class="tag">PostgreSQL</span></div>
+      </div>
+    </div>
+
+    <div class="mile">✈ 2025 — relocated Chicago → Mumbai</div>
+
+    <div class="node" data-tags="ml backend cloud lead">
+      <div class="card">
+        <div class="crow"><span class="co">Bectran, Inc.</span><span class="dt">Jan 2025 — Jun 2025</span></div>
+        <div class="rl">Software Development Engineer II <span style="color:var(--gr);font-size:11.5px;font-family:var(--mono)">↑ promoted</span></div>
+        <div class="loc">⌖ Schaumburg, US</div>
+        <ul>
+          <li><b>Spearheaded strategic ML initiatives</b> from conceptual design to production deployment.</li>
+          <li><b>Led a core ML classification architecture</b> (Python, Scikit-learn, NumPy) reducing manual processing dependencies over <em>90%</em>.</li>
+          <li><b>Architected multi-tenant SSO</b> in Flask to OAuth 2.0 / SAML 2.0, dropping auth support tickets <em>35%</em>.</li>
+          <li><b>Optimised cloud delivery</b> via S3 migration and CloudFront redirection — <em>200ms</em> latency cut, <em>40%</em> lower CDN cost.</li>
+          <li><b>Mentored engineering trainees</b> across Python, system design and MLOps practices.</li>
+        </ul>
+        <div class="tags"><span class="tag">Scikit-learn</span><span class="tag">Flask</span><span class="tag">OAuth/SAML</span><span class="tag">AWS</span><span class="tag">Datadog</span></div>
+      </div>
+    </div>
+
+    <div class="node" data-tags="llmops rag ml">
+      <div class="card">
+        <div class="crow"><span class="co">Bectran, Inc.</span><span class="dt">Apr 2024 — Jan 2025</span></div>
+        <div class="rl">Software Engineer</div><div class="loc">⌖ Schaumburg, US</div>
+        <ul>
+          <li><b>Standardised MLOps practices</b> — MLflow experiment tracking, model versioning, containerized releases via Docker and Jenkins.</li>
+          <li><b>Designed semantic retrieval architectures</b> on FAISS vector embeddings for instant similarity search over dense corporate repositories.</li>
+        </ul>
+        <div class="tags"><span class="tag">MLflow</span><span class="tag">FAISS</span><span class="tag">Docker</span><span class="tag">Jenkins</span></div>
+      </div>
+    </div>
+
+    <div class="node" data-tags="nlp ml">
+      <div class="card">
+        <div class="crow"><span class="co">NFTGamerTV</span><span class="dt">Aug 2023 — Apr 2024</span></div>
+        <div class="rl">Software Developer</div><div class="loc">⌖ United States (Remote)</div>
+        <ul>
+          <li><b>Designed NL sentiment assessment systems</b> mapped to social and blockchain behaviours to generate dynamic user trust metrics.</li>
+          <li><b>Audited smart contract security</b> across the WAX Blockchain ecosystem ahead of consumer launches.</li>
+        </ul>
+        <div class="tags"><span class="tag">NLP</span><span class="tag">Sentiment</span><span class="tag">WAX</span></div>
+      </div>
+    </div>
+
+    <div class="node" data-tags="backend cloud">
+      <div class="card">
+        <div class="crow"><span class="co">Site IQ LLC</span><span class="dt">Aug 2022 — Dec 2022</span></div>
+        <div class="rl">Software Developer — IoT</div><div class="loc">⌖ Lombard, US</div>
+        <ul>
+          <li><b>Engineered driver logic and microservices</b> in Node.js and NestJS to scale peripheral connectivity and automate asset initialization within IoT Hubs.</li>
+        </ul>
+        <div class="tags"><span class="tag">Node.js</span><span class="tag">NestJS</span><span class="tag">IoT</span></div>
+      </div>
+    </div>
+
+    <div class="mile">🎓 2021–2023 — M.S. Computer Science, University of Illinois Chicago</div>
+
+    <div class="node" data-tags="ml data nlp">
+      <div class="card">
+        <div class="crow"><span class="co">InformDS Technologies</span><span class="dt">Jun 2018 — Jul 2021</span></div>
+        <div class="rl">Software Developer / ML Researcher</div><div class="loc">⌖ Mumbai, India</div>
+        <ul>
+          <li><b>Built a custom handwriting recognition engine</b> using CRNN with bespoke image noise-removal for prescription data translation.</li>
+          <li><b>Developed core modules for a digital healthcare framework</b> aligned to the Government of India's <b>NDHM / ABDM</b> using FHIR interoperability standards.</li>
+          <li><b>Implemented medical analytics architectures</b> on Apache Spark + Azure, turning raw data into low-latency executive dashboards.</li>
+          <li><b>Trained junior data engineers</b>, leading code reviews and scalable data architecture practice.</li>
+        </ul>
+        <div class="tags"><span class="tag">CRNN</span><span class="tag">FHIR</span><span class="tag">NDHM/ABDM</span><span class="tag">Spark</span><span class="tag">Azure</span></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="console"><div class="wrap">
+  <div class="shead"><span class="idx">03</span><h2>Console</h2></div>
+  <p class="sub">A real shell. Type a command and hit enter.</p>
+  <div class="term live">
+    <div class="tbar"><i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i><span>zsh — interactive</span></div>
+    <div class="livebody" id="log"></div>
+    <form class="lin" id="form" autocomplete="off">
+      <span>shaun@mumbai:~$</span>
+      <input id="cmd" aria-label="terminal input" spellcheck="false">
+    </form>
+  </div>
+  <p class="hint">try <code>help</code> · <code>skills</code> · <code>stack</code> · <code>contact</code> · <code>hire</code> · <code>sudo</code></p>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <div class="shead"><span class="idx">04</span><h2>Education</h2></div>
+  <div class="edu">
+    <div class="educard"><div class="dg">M.S. Computer Science</div>
+      <div class="sc">University of Illinois Chicago</div><div class="yr">2021 — 2023 · Chicago, USA</div></div>
+    <div class="educard"><div class="dg">B.E. Computer Engineering</div>
+      <div class="sc">Fr. Conceicao Rodrigues College of Engineering, University of Mumbai</div>
+      <div class="yr">2014 — 2018 · Mumbai, India</div></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="flinks">
+    <a href="mailto:shaunkollannur@gmail.com">email</a>
+    <a href="https://linkedin.com/in/shaunkollannur" target="_blank" rel="noopener">linkedin</a>
+    <a href="https://github.com/shauniop" target="_blank" rel="noopener">github</a>
+    <a href="Shaun_Kollannur_Resume.pdf" download>resume.pdf</a>
+  </div>
+  <div>Mumbai, Maharashtra, India · +91 96195 13016</div>
+</div></footer>
+
+<script>
+const RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- boot sequence ---------- */
+const BOOT=[
+ {p:'shaun@mumbai:~$ ',c:'whoami',o:'Shaun Sebi Kollannur'},
+ {p:'shaun@mumbai:~$ ',c:'cat role.txt',o:'Senior AI Engineer · Agentic AI // LLM // RAG',cls:'p'},
+ {p:'shaun@mumbai:~$ ',c:'uptime',o:'7+ years · US & India · shipping to production'}
+];
+const boot=document.getElementById('boot');
+let bi=0;
+function bootLine(){
+  if(bi>=BOOT.length){
+    const f=document.createElement('div');
+    f.className='tline on';
+    f.innerHTML='<span class="ps1">shaun@mumbai:~$ </span><span class="cur"></span>';
+    boot.appendChild(f); return;
+  }
+  const s=BOOT[bi], row=document.createElement('div');
+  row.className='tline on';
+  row.innerHTML='<span class="ps1">'+s.p+'</span><span class="typed"></span>';
+  boot.appendChild(row);
+  const t=row.querySelector('.typed');
+  if(RM){ t.textContent=s.c; emit(s); bi++; bootLine(); return; }
+  let i=0;
+  const iv=setInterval(()=>{
+    t.textContent=s.c.slice(0,++i);
+    if(i>=s.c.length){clearInterval(iv); setTimeout(()=>{emit(s);bi++;bootLine();},170);}
+  },42);
+}
+function emit(s){
+  const o=document.createElement('div');
+  o.className='tline on out'+(s.cls?' '+s.cls:'');
+  o.textContent='→ '+s.o; boot.appendChild(o);
+}
+bootLine();
+
+/* ---------- animated counters ---------- */
+const cio=new IntersectionObserver((es)=>{
+  es.forEach(e=>{
+    if(!e.isIntersecting||e.target.dataset.done)return;
+    e.target.dataset.done=1;
+    const to=+e.target.dataset.to, suf=e.target.dataset.suf||'';
+    if(RM){e.target.textContent=to+suf;return;}
+    const dur=1250, t0=performance.now();
+    const step=(t)=>{
+      const p=Math.min((t-t0)/dur,1);
+      const v=Math.round(to*(1-Math.pow(1-p,3)));
+      e.target.textContent=v+suf;
+      if(p<1)requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+    // Guarantee the final value even if rAF is throttled (backgrounded tab).
+    setTimeout(()=>{e.target.textContent=to+suf;},dur+150);
+  });
+},{threshold:.55});
+document.querySelectorAll('.snum').forEach(n=>cio.observe(n));
+
+/* ---------- timeline reveal + spine fill ---------- */
+const nodes=[...document.querySelectorAll('.node')];
+const nio=new IntersectionObserver((es)=>{
+  es.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('vis'); });
+},{threshold:.15});
+nodes.forEach(n=>nio.observe(n));
+
+const fill=document.getElementById('spinefill'), tl=document.querySelector('.tl');
+function spine(){
+  if(!tl)return;
+  const r=tl.getBoundingClientRect(), vh=innerHeight;
+  const p=Math.max(0,Math.min(1,(vh*0.75-r.top)/r.height));
+  fill.style.height=(p*100)+'%';
+}
+addEventListener('scroll',spine,{passive:true}); addEventListener('resize',spine); spine();
+
+/* ---------- skill filters ---------- */
+const TAGS={agentic:'Agentic AI',rag:'RAG / Search',llmops:'LLMOps / MLOps',ml:'Machine Learning',
+            nlp:'NLP',backend:'Backend',cloud:'Cloud',data:'Data Eng',lead:'Leadership'};
+const fbox=document.getElementById('filters'), fnote=document.getElementById('fnote');
+let active=null;
+Object.entries(TAGS).forEach(([k,label])=>{
+  const b=document.createElement('button');
+  b.className='f'; b.textContent=label; b.dataset.k=k; b.type='button';
+  b.onclick=()=>{
+    active = (active===k) ? null : k;
+    [...fbox.children].forEach(c=>c.classList.toggle('act',c.dataset.k===active));
+    let n=0;
+    nodes.forEach(nd=>{
+      const hit = !active || nd.dataset.tags.includes(active);
+      nd.classList.toggle('dim',!hit);
+      if(hit)n++;
+    });
+    fnote.textContent = active ? '> filter: '+label+' — '+n+' role'+(n===1?'':'s')+' matched  [click again to clear]' : '';
+  };
+  fbox.appendChild(b);
+});
+
+/* ---------- interactive terminal ---------- */
+const log=document.getElementById('log'), cmd=document.getElementById('cmd'), form=document.getElementById('form');
+const CMDS={
+ help:()=>['Available commands:','',
+   '  whoami      who I am','  skills      what I work with','  stack       current tooling',
+   '  experience  where I have worked','  education   degrees','  contact     how to reach me',
+   '  hire        why you should','  resume      download the PDF','  clear       wipe the screen'],
+ whoami:()=>['Shaun Sebi Kollannur','Senior AI Engineer @ Unico Connect, Mumbai','7+ years across US and Indian enterprises.'],
+ skills:()=>['agentic  : LangGraph, LangChain, CrewAI, AutoGen, MCP',
+   'rag      : FAISS, Pinecone, Chroma, hybrid retrieval, re-ranking',
+   'llmops   : MLflow, Docker, Kubernetes, Jenkins, GitHub Actions',
+   'ml       : TensorFlow, PyTorch, Scikit-learn, CRNN, NER, OCR',
+   'backend  : Python, FastAPI, Flask, Node.js, NestJS, PostgreSQL'],
+ stack:()=>['$ cat current_stack.yaml','  language:  Python','  agents:    LangGraph + LangChain',
+   '  vectors:   FAISS','  serving:   Docker / Kubernetes','  tracking:  MLflow','  db:        PostgreSQL'],
+ experience:()=>['2026 →  Unico Connect        Senior AI Engineer    Mumbai',
+   '2025    SmartDW Inc.          AI/ML Engineer        Chicago',
+   '2025    Bectran, Inc.         SDE II                Schaumburg',
+   '2024    Bectran, Inc.         Software Engineer     Schaumburg',
+   '2023    NFTGamerTV            Software Developer    Remote',
+   '2022    Site IQ LLC           Developer (IoT)       Lombard',
+   '2018    InformDS Technologies SWE / ML Researcher   Mumbai'],
+ education:()=>['M.S. Computer Science — University of Illinois Chicago (2021–2023)',
+   'B.E. Computer Engineering — Fr. C. Rodrigues College, Univ. of Mumbai (2014–2018)'],
+ contact:()=>['email     shaunkollannur@gmail.com','phone     +91 96195 13016',
+   'linkedin  linkedin.com/in/shaunkollannur','github    github.com/shauniop','location  Mumbai, Maharashtra, India'],
+ hire:()=>['Reasons, ranked:','','  1. Ships agentic systems to production, not demos.',
+   '  2. 80% manual effort cut. 82% accuracy lift. Numbers, not adjectives.',
+   '  3. Backend depth underneath the AI — it stays up.','  4. Already in Mumbai. No relocation, no visa.','',
+   'Run `contact` to start a conversation.'],
+ resume:()=>{window.location.href='Shaun_Kollannur_Resume.pdf';return['↓ downloading Shaun_Kollannur_Resume.pdf ...'];},
+ sudo:()=>['Nice try. You do not have sudo privileges here. 🙂'],
+ ls:()=>['skills/  experience/  education/  contact/  resume.pdf'],
+ date:()=>[new Date().toString()],
+ echo:(a)=>[a.join(' ')||''],
+ exit:()=>['There is no escape. Try `contact` instead.']
+};
+function out(text,cls){
+  const d=document.createElement('div');
+  d.className='lrow'+(cls?' '+cls:''); d.textContent=text;
+  log.appendChild(d); log.scrollTop=log.scrollHeight;
+}
+function run(raw){
+  const line=raw.trim(); 
+  out('shaun@mumbai:~$ '+line,'ps1');
+  if(!line) return;
+  const [c,...args]=line.split(/\s+/);
+  const key=c.toLowerCase();
+  if(key==='clear'){log.innerHTML='';return;}
+  const fn=CMDS[key];
+  if(!fn){ out('zsh: command not found: '+c,'out p'); out('Type `help` for available commands.','out'); return; }
+  fn(args).forEach(l=>out(l,'out'));
+}
+form.addEventListener('submit',e=>{e.preventDefault(); run(cmd.value); cmd.value='';});
+out('Welcome. This is a working shell.','out');
+out('','');
+run('help');
+</script>
+</body>
+</html>
