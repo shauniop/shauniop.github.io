@@ -56,67 +56,139 @@ if (motion.matches && !location.hash && firstVisit()) {
   </section>
   <section id="journey">
     <div class="heading">
-      <h2>Experience</h2>
-      <label id="skills">Filter by skill <select aria-label="Filter by skill"><option value="">All skills</option></select></label>
+      <h2>Experience<span>.</span></h2>
+      <label id="skills"><select aria-label="Filter by skill"><option value="">All skills</option></select></label>
     </div>
-    <details data-tags="agentic rag llmops lead">
-      <summary><span>Jul 2026 — Present</span><strong>Unico&nbsp;Connect</strong><span>Senior AI Engineer</span></summary>
-      <div class="description"><span>Mumbai, India</span><ul>
-          <li><b>Architected production multi-agent AI systems</b> using LangGraph and LangChain — autonomous tool-calling and multi-step reasoning that cut manual handling effort by <em>80%</em>.</li>
-          <li><b>Designed enterprise RAG &amp; semantic search</b> over large unstructured client corpora with hybrid retrieval and re-ranking, lifting factual accuracy <em>82%</em>.</li>
-          <li><b>Delivered end-to-end LLM integrations</b> into client-facing products — solution design, prompt life-cycle, evaluation and guardrails through production rollout.</li>
-          <li><b>Lead the AI engineering practice</b> — mentoring engineers, setting LLMOps standards, driving pre-sales solutioning.</li>
-        </ul></div>
-    </details>
-    <details data-tags="agentic rag llmops nlp data">
-      <summary><span>Aug 2025 — Apr 2026</span><strong>SmartDW Inc.</strong><span>AI/ML Engineer</span></summary>
-      <div class="description"><span>Chicago, US</span><ul>
-          <li><b>Architected production-grade Agentic RAG</b> with LangChain Agents and custom tools for multi-step reasoning and autonomous validation over enterprise financial data.</li>
-          <li><b>Established the Generative AI roadmap</b> for client reporting — automated narrative generation, cutting manual drafting cycles <em>20%</em>.</li>
-          <li><b>Scaled enterprise LLMOps and ML pipelines</b> with TensorFlow and Scikit-learn across structured and unstructured streams.</li>
-          <li><b>Engineered scalable NLP</b> — OCR extraction, NER and intent classification automating over <em>90%</em> of unstructured pipelines.</li>
-          <li><b>Tuned PostgreSQL</b> structures, indexes and materialized views, boosting downstream model processing <em>25%</em>.</li>
-        </ul></div>
-    </details>
-    <details data-tags="ml backend cloud lead">
-      <summary><span>Jan 2025 — Jun 2025</span><strong>Bectran, Inc.</strong><span>Software Development Engineer II</span></summary>
-      <div class="description"><span>Schaumburg, US</span><ul>
-          <li><b>Spearheaded strategic ML initiatives</b> from conceptual design to production deployment.</li>
-          <li><b>Led a core ML classification architecture</b> (Python, Scikit-learn, NumPy) reducing manual processing dependencies over <em>90%</em>.</li>
-          <li><b>Architected multi-tenant SSO</b> in Flask to OAuth 2.0 / SAML 2.0, dropping auth support tickets <em>35%</em>.</li>
-          <li><b>Optimised cloud delivery</b> via S3 migration and CloudFront redirection — <em>200ms</em> latency cut, <em>40%</em> lower CDN cost.</li>
-          <li><b>Mentored engineering trainees</b> across Python, system design and MLOps practices.</li>
-        </ul></div>
-    </details>
-    <details data-tags="llmops rag ml">
-      <summary><span>Apr 2024 — Jan 2025</span><strong>Bectran, Inc.</strong><span>Software Engineer</span></summary>
-      <div class="description"><span>Schaumburg, US</span><ul>
-          <li><b>Standardised MLOps practices</b> — MLflow experiment tracking, model versioning, containerized releases via Docker and Jenkins.</li>
-          <li><b>Designed semantic retrieval architectures</b> on FAISS vector embeddings for instant similarity search over dense corporate repositories.</li>
-        </ul></div>
-    </details>
-    <details data-tags="nlp ml">
-      <summary><span>Aug 2023 — Apr 2024</span><strong>NFTGamerTV</strong><span>Software Developer</span></summary>
-      <div class="description"><span>United States (Remote)</span><ul>
-          <li><b>Designed NL sentiment assessment systems</b> mapped to social and blockchain behaviours to generate dynamic user trust metrics.</li>
-          <li><b>Audited smart contract security</b> across the WAX Blockchain ecosystem ahead of consumer launches.</li>
-        </ul></div>
-    </details>
-    <details data-tags="backend cloud">
-      <summary><span>Aug 2022 — Dec 2022</span><strong>Site IQ LLC</strong><span>Software Developer — IoT</span></summary>
-      <div class="description"><span>Lombard, US</span><ul>
-          <li><b>Engineered driver logic and microservices</b> in Node.js and NestJS to scale peripheral connectivity and automate asset initialization within IoT Hubs.</li>
-        </ul></div>
-    </details>
-    <details data-tags="ml data nlp">
-      <summary><span>Jun 2018 — Jul 2021</span><strong>InformDS Technologies</strong><span>Software Developer / ML Researcher</span></summary>
-      <div class="description"><span>Mumbai, India</span><ul>
-          <li><b>Built a custom handwriting recognition engine</b> using CRNN with bespoke image noise-removal for prescription data translation.</li>
-          <li><b>Developed core modules for a digital healthcare framework</b> aligned to the Government of India's <b>NDHM / ABDM</b> using FHIR interoperability standards.</li>
-          <li><b>Implemented medical analytics architectures</b> on Apache Spark + Azure, turning raw data into low-latency executive dashboards.</li>
-          <li><b>Trained junior data engineers</b>, leading code reviews and scalable data architecture practice.</li>
-        </ul></div>
-    </details>
+    <div class="career">
+      <button type="button" class="job" data-tags="agentic rag llmops lead" aria-expanded="true" aria-controls="role-0" style="--disk:#ff812b">
+        <span class="disk" aria-hidden="true"></span>
+        <span><strong>Unico&nbsp;Connect</strong><small>Jul 2026 — Present</small></span>
+      </button>
+      <article id="role-0" class="record" aria-label="Unico&nbsp;Connect, Senior AI Engineer">
+        <div class="titlebar"><span>Mumbai, India</span><span>Jul 2026 — Present</span></div>
+        <div class="record-body">
+          <h3>Unico&nbsp;Connect</h3>
+          <p class="position">Senior AI Engineer</p>
+          <dl>
+            <div><dt>less manual effort</dt><dd>80%</dd></div>
+            <div><dt>lift in factual accuracy</dt><dd>82%</dd></div>
+          </dl>
+          <ul>
+            <li>I used LangGraph and LangChain to build agents that choose tools and complete tasks across multiple steps.</li>
+            <li>For document search, I combined keyword and semantic retrieval, then re-ranked the results to improve factual accuracy.</li>
+            <li>I lead the AI engineering team, mentor engineers and guide client projects from early proposals through evaluation, guardrails and rollout.</li>
+          </ul>
+          <p class="tech">LangGraph · LangChain · RAG · LLMOps</p>
+        </div>
+      </article>
+      <button type="button" class="job" data-tags="agentic rag llmops nlp data" aria-expanded="false" aria-controls="role-1" style="--disk:#91c4fa">
+        <span class="disk" aria-hidden="true"></span>
+        <span><strong>SmartDW Inc.</strong><small>Aug 2025 — Apr 2026</small></span>
+      </button>
+      <article id="role-1" class="record" aria-label="SmartDW Inc., AI/ML Engineer" hidden>
+        <div class="titlebar"><span>Chicago, US</span><span>Aug 2025 — Apr 2026</span></div>
+        <div class="record-body">
+          <h3>SmartDW Inc.</h3>
+          <p class="position">AI/ML Engineer</p>
+          <dl>
+            <div><dt>of unstructured pipelines automated</dt><dd>90%+</dd></div>
+            <div><dt>fewer drafting cycles</dt><dd>20%</dd></div>
+          </dl>
+          <ul>
+            <li>I built agents that retrieve and validate financial data, then generate the narrative for client reports.</li>
+            <li>I combined OCR, entity recognition and intent classification to process unstructured documents and scaled the ML pipelines behind them.</li>
+            <li>Tuning PostgreSQL indexes and materialized views improved downstream model processing by 25%.</li>
+          </ul>
+          <p class="tech">LangChain · TensorFlow · Scikit-learn · PostgreSQL</p>
+        </div>
+      </article>
+      <button type="button" class="job" data-tags="ml backend cloud lead" aria-expanded="false" aria-controls="role-2" style="--disk:#bfa6fe">
+        <span class="disk" aria-hidden="true"></span>
+        <span><strong>Bectran, Inc.</strong><small>Jan 2025 — Jun 2025</small></span>
+      </button>
+      <article id="role-2" class="record" aria-label="Bectran, Inc., Software Development Engineer II" hidden>
+        <div class="titlebar"><span>Schaumburg, US</span><span>Jan 2025 — Jun 2025</span></div>
+        <div class="record-body">
+          <h3>Bectran, Inc.</h3>
+          <p class="position">Software Development Engineer II</p>
+          <dl>
+            <div><dt>fewer sign-in tickets</dt><dd>35%</dd></div>
+            <div><dt>lower CDN costs</dt><dd>40%</dd></div>
+          </dl>
+          <ul>
+            <li>I led a classification project from design to production that reduced manual processing by more than 90%.</li>
+            <li>I built multi-tenant single sign-on with OAuth 2.0 and SAML, then cut delivery latency by 200 ms by migrating assets to S3 and CloudFront.</li>
+            <li>I mentored trainees in Python, system design and MLOps.</li>
+          </ul>
+          <p class="tech">Python · Scikit-learn · NumPy · Flask · AWS</p>
+        </div>
+      </article>
+      <button type="button" class="job" data-tags="llmops rag ml" aria-expanded="false" aria-controls="role-3" style="--disk:#bfa6fe">
+        <span class="disk" aria-hidden="true"></span>
+        <span><strong>Bectran, Inc.</strong><small>Apr 2024 — Jan 2025</small></span>
+      </button>
+      <article id="role-3" class="record" aria-label="Bectran, Inc., Software Engineer" hidden>
+        <div class="titlebar"><span>Schaumburg, US</span><span>Apr 2024 — Jan 2025</span></div>
+        <div class="record-body">
+          <h3>Bectran, Inc.</h3>
+          <p class="position">Software Engineer</p>
+          <ul>
+            <li>I built semantic search across company documents using FAISS to find similar passages.</li>
+            <li>I introduced experiment tracking and model versioning with MLflow and standardized releases using Docker and Jenkins.</li>
+          </ul>
+          <p class="tech">FAISS · MLflow · Docker · Jenkins</p>
+        </div>
+      </article>
+      <button type="button" class="job" data-tags="nlp ml" aria-expanded="false" aria-controls="role-4" style="--disk:#ff99b9">
+        <span class="disk" aria-hidden="true"></span>
+        <span><strong>NFTGamerTV</strong><small>Aug 2023 — Apr 2024</small></span>
+      </button>
+      <article id="role-4" class="record" aria-label="NFTGamerTV, Software Developer" hidden>
+        <div class="titlebar"><span>United States (Remote)</span><span>Aug 2023 — Apr 2024</span></div>
+        <div class="record-body">
+          <h3>NFTGamerTV</h3>
+          <p class="position">Software Developer</p>
+          <ul>
+            <li>I built a sentiment analysis system that combined social activity with blockchain behavior to estimate user trust.</li>
+            <li>I audited smart contracts in the WAX ecosystem before consumer launches.</li>
+          </ul>
+          <p class="tech">NLP · Sentiment analysis · WAX</p>
+        </div>
+      </article>
+      <button type="button" class="job" data-tags="backend cloud" aria-expanded="false" aria-controls="role-5" style="--disk:#8cd8ae">
+        <span class="disk" aria-hidden="true"></span>
+        <span><strong>Site IQ LLC</strong><small>Aug 2022 — Dec 2022</small></span>
+      </button>
+      <article id="role-5" class="record" aria-label="Site IQ LLC, Software Developer — IoT" hidden>
+        <div class="titlebar"><span>Lombard, US</span><span>Aug 2022 — Dec 2022</span></div>
+        <div class="record-body">
+          <h3>Site IQ LLC</h3>
+          <p class="position">Software Developer — IoT</p>
+          <ul>
+            <li>I wrote device drivers and backend services to connect peripherals to IoT hubs.</li>
+            <li>I automated the setup of newly connected assets using Node.js and NestJS.</li>
+          </ul>
+          <p class="tech">Node.js · NestJS · IoT</p>
+        </div>
+      </article>
+      <button type="button" class="job" data-tags="ml data nlp" aria-expanded="false" aria-controls="role-6" style="--disk:#ffd14d">
+        <span class="disk" aria-hidden="true"></span>
+        <span><strong>InformDS Technologies</strong><small>Jun 2018 — Jul 2021</small></span>
+      </button>
+      <article id="role-6" class="record" aria-label="InformDS Technologies, Software Developer / ML Researcher" hidden>
+        <div class="titlebar"><span>Mumbai, India</span><span>Jun 2018 — Jul 2021</span></div>
+        <div class="record-body">
+          <h3>InformDS Technologies</h3>
+          <p class="position">Software Developer / ML Researcher</p>
+          <ul>
+            <li>I trained a CRNN handwriting recognition model to read prescriptions and developed image filters to remove noise before recognition.</li>
+            <li>I built healthcare modules using FHIR to exchange records under India’s NDHM and ABDM standards.</li>
+            <li>I built clinical dashboards on Spark and Azure, trained junior data engineers and led code reviews.</li>
+          </ul>
+          <p class="tech">CRNN · FHIR · Apache Spark · Azure</p>
+        </div>
+      </article>
+    </div>
   </section>
   <section id="about">
     <h2>About</h2>
@@ -192,11 +264,34 @@ const TAGS={agentic:'Agentic AI',rag:'RAG / Search',llmops:'LLMOps / MLOps',ml:'
             nlp:'NLP',backend:'Backend',cloud:'Cloud',data:'Data Eng',lead:'Leadership'};
 const filter = document.querySelector('select');
 for (const [tag, label] of Object.entries(TAGS)) filter.add(new Option(label, tag));
-filter.onchange = () => {
-  for (const row of document.querySelectorAll('[data-tags]')) {
-    row.hidden = filter.value && !row.dataset.tags.split(' ').includes(filter.value);
+const jobs = [...document.querySelectorAll('.job')];
+const narrow = matchMedia('(max-width: 800px)');
+function selectJob(selected) {
+  for (const job of jobs) {
+    const active = job === selected;
+    job.setAttribute('aria-expanded', String(active));
+    document.getElementById(job.getAttribute('aria-controls')).hidden = !active;
   }
-};
+}
+for (const job of jobs) {
+  job.onclick = () => {
+    const collapse = narrow.matches && job.getAttribute('aria-expanded') === 'true';
+    selectJob(collapse ? null : job);
+    if (narrow.matches && job.getBoundingClientRect().top < 0) {
+      job.scrollIntoView({block:'start'});
+    }
+  };
+}
+function applySkill() {
+  for (const job of jobs) {
+    job.hidden = !!filter.value && !job.dataset.tags.split(' ').includes(filter.value);
+  }
+  const visible = jobs.filter(job => !job.hidden);
+  selectJob(visible.find(job => job.getAttribute('aria-expanded') === 'true') || visible[0]);
+}
+filter.onchange = applySkill;
+narrow.addEventListener('change', applySkill);
+applySkill();
 </script>
 </body>
 </html>
