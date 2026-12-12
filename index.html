@@ -47,7 +47,10 @@ if (motion.matches && !location.hash && firstVisit()) {
     </div>
     <div class="computer">
       <img src="desktop.webp" width="1254" height="1254" alt="Smiling translucent orange desktop computer" fetchpriority="high">
-      <div class="eyes" aria-hidden="true"></div>
+      <button class="screen" type="button" aria-label="Say hello to the computer">
+        <span class="eyes" aria-hidden="true"></span>
+        <span class="hearts" aria-hidden="true"></span>
+      </button>
       <div class="power" aria-hidden="true"></div>
     </div>
   </section>
@@ -131,7 +134,13 @@ if (motion.matches && !location.hash && firstVisit()) {
 const hero = document.querySelector('.hero');
 const computer = document.querySelector('.computer');
 const portrait = computer.querySelector('img');
-const eyes = computer.querySelector('.eyes');
+const screenButton = computer.querySelector('.screen');
+let reactionTimer;
+screenButton.addEventListener('click', () => {
+  clearTimeout(reactionTimer);
+  computer.classList.add('happy');
+  reactionTimer = setTimeout(() => computer.classList.remove('happy'), 1500);
+});
 
 function finishBoot() {
   if (!boot.classList.contains('starting')) return;
@@ -154,8 +163,10 @@ if (boot.classList.contains('starting')) {
 }
 
 function lookAt(x, y) {
-  eyes.style.setProperty('--x', x * 40 + '%');
-  eyes.style.setProperty('--y', y * 16 + '%');
+  computer.style.setProperty('--yaw', x * 2.2 + 'deg');
+  computer.style.setProperty('--pitch', -y * 1.8 + 'deg');
+  computer.style.setProperty('--x', x * 40 + '%');
+  computer.style.setProperty('--y', y * 16 + '%');
 }
 hero.addEventListener('pointermove', event => {
   if (!motion.matches || event.pointerType === 'touch') return;

@@ -151,18 +151,6 @@ footer a:first-child{font-size:clamp(18px,3vw,52px);letter-spacing:-.05em}
   #boot.ready ~ main .intro p { animation-delay: .105s }
   #boot.ready ~ main .links { animation-delay: .155s }
   #boot.ready ~ main .computer { animation: arrive .55s ease-out backwards }
-  /* Match the pitch and eye positions of the CRT in desktop.webp. */
-  .eyes {
-    display: block;
-    position: absolute;
-    left: 36%;
-    top: 26%;
-    width: 13.5%;
-    height: 7.5%;
-    transform: rotate(4deg);
-    background: linear-gradient(105deg, #312720, #221b15);
-    mask-image: radial-gradient(ellipse, black 57%, transparent 73%);
-  }
   .eyes:before, .eyes:after {
     content: '';
     position: absolute;
@@ -203,4 +191,76 @@ footer a:first-child{font-size:clamp(18px,3vw,52px);letter-spacing:-.05em}
     43.5% { scale: 1 .06 }
   }
   @keyframes pulse { from { opacity: .06 } to { opacity: .65 } }
+}
+
+/* Keep the native cursor hotspot and keyboard focus. */
+@media (hover: hover) and (pointer: fine) and (forced-colors: none) {
+  html { cursor: url("arrow.svg") 2 2, auto }
+  a, summary, select, .screen { cursor: url("hand.svg") 10 3, pointer }
+  p, li { cursor: text }
+}
+.screen {
+  position: absolute;
+  inset: 14.6% auto auto 25.4%;
+  width: 36%;
+  height: 30%;
+  border: 0;
+  border-radius: 16%;
+  padding: 0;
+  background: transparent;
+  touch-action: manipulation;
+}
+.screen:focus-visible { outline: 3px solid #fff4bc; outline-offset: 3px }
+.eyes {
+  background: linear-gradient(105deg, #312720, #221b15);
+  mask-image: radial-gradient(ellipse, black 57%, transparent 73%);
+}
+.happy .eyes { display: block }
+.eyes, .hearts {
+  position: absolute;
+  inset: 38% auto auto 29.4%;
+  width: 37.5%;
+  height: 25%;
+  transform: rotate(4deg);
+}
+.hearts { opacity: 0 }
+.hearts:before, .hearts:after {
+  content: '';
+  position: absolute;
+  top: 19%;
+  left: 1%;
+  width: 34%;
+  aspect-ratio: 1;
+  background: #ff8357;
+  clip-path: polygon(0 14%,14% 14%,14% 0,43% 0,43% 14%,57% 14%,57% 0,86% 0,86% 14%,100% 14%,100% 57%,86% 57%,86% 71%,71% 71%,71% 85%,57% 85%,57% 100%,43% 100%,43% 85%,29% 85%,29% 71%,14% 71%,14% 57%,0 57%);
+}
+.hearts:after { left: 65% }
+.happy .hearts { opacity: 1 }
+.happy .eyes:before, .happy .eyes:after { opacity: 0 }
+@media (prefers-reduced-motion: no-preference) {
+  .computer {
+    transform: perspective(1100px) rotateY(var(--yaw, 0deg)) rotateX(var(--pitch, 0deg));
+    transition: transform .38s ease-out;
+  }
+  .screen:before {
+    content: '';
+    position: absolute;
+    inset: 7% 4% 2%;
+    border-radius: 14%;
+    transform: rotate(4deg);
+    background: linear-gradient(115deg, transparent 40%, #fff7cc28 50%, transparent 60%) 100% 0 / 320% 100%;
+    opacity: 0;
+  }
+  .screen:is(:hover, :focus-visible):before { animation: glint .85s ease-out }
+  .happy .hearts { animation: beat .55s ease-out 2 }
+  .happy .power { animation: pulse .3s ease-in-out 4 alternate }
+  @keyframes glint {
+    0% { opacity: 0; background-position: 100% 0 }
+    30%, 70% { opacity: 1 }
+    100% { opacity: 0; background-position: 0 0 }
+  }
+  @keyframes beat {
+    0%, 100% { scale: 1 }
+    35% { scale: 1.11 }
+  }
 }
