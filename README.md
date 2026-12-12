@@ -1,15 +1,8 @@
 # Shaun Sebi Kollannur — Portfolio Site
 
-A single-page, dependency-free portfolio. Dark neon aesthetic, terminal hero,
-scroll-driven career timeline, animated metrics, filterable skills, and a
-working interactive shell.
+A static portfolio with an interactive desktop computer and filterable experience.
 
-## Files
-
-| File | Purpose |
-|---|---|
-| `index.html` | The entire site — HTML, CSS and JS inlined. No build step. |
-| `Shaun_Kollannur_Resume.pdf` | Served by the Download Résumé button (relative link). |
+The content lives in `index.html`. Edit `style.css` for layout and `desktop.webp` for the hero artwork. Geist is bundled under the SIL Open Font License in `OFL.txt`.
 
 ## Deploy to GitHub Pages
 
@@ -50,28 +43,3 @@ stay the same or the download button breaks:
 ```bash
 cp ../ShaunResumeSep26.pdf Shaun_Kollannur_Resume.pdf
 ```
-
-## Customising
-
-Everything visual is a CSS variable at the top of `index.html`:
-
-```css
---cy:#22d3ee;   /* cyan   — primary accent, stats, links */
---pu:#a855f7;   /* purple — section numbers, secondary glow */
---gr:#34d399;   /* green  — terminal prompt, "current role" pulse */
---am:#fbbf24;   /* amber  — dates */
-```
-
-- **Terminal commands** — the `CMDS` object near the bottom of the script.
-- **Boot sequence** — the `BOOT` array.
-- **Skill filters** — the `TAGS` object; each role's `data-tags` attribute
-  controls which filters match it.
-
-## Notes
-
-- Respects `prefers-reduced-motion` — all animation is disabled for users who
-  ask for it.
-- Google Fonts (Space Grotesk, JetBrains Mono) load from CDN; everything else is
-  self-contained.
-- This site is the *expressive* version. The LaTeX PDF in the parent folder is
-  the ATS-safe one — send that to job portals like Naukri.
